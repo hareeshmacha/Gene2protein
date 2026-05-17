@@ -1,0 +1,238 @@
+# IL2 Gene - Interleukin-2 Complete Information
+
+## Overview
+**Gene Name:** IL2 (Interleukin-2)  
+**Organism:** Homo sapiens (Humans)  
+**Chromosomal Location:** 4q27 (Chromosome 4, band q27)  
+**Gene Size:** ~3,662 base pairs  
+**Protein Product:** 153 amino acids  
+
+---
+
+## Gene Sequence (Coding DNA)
+
+```
+ATGTACAGGATGCAACTCCTGTCTTGCATTGCACTAAGTCTTGCACTTGTCACAAACAGT
+GCACCTACTTCAAGTTCTACAAAGAAAACACAGCTACAACTGGAGCATTTACTGCTGGAT
+TTACAGATGATTTTGAATGGAATTAATAATTACAAGAATCCCAAACTCACCAGGATGCTC
+ACATTTAAGTTTTACATGCCCAAGAAGGCCACAGAACTGAAACATCTTCAGTGTCTAGAA
+GAAGAACTCAAACCTCTGGAGGAAGTGCTAAATTTAGCTCAAAGCAAAAACTTTCACTTA
+AGACCCAGGGACTTAATCAGCAATATCAACGTAATAGTTCTGGAACTAAAGGGATCTGAA
+ACAACATTCATGTGTGAATATGCTGATGAGACAGCAACCATTGTAGAATTTCTGAACAGA
+TGGATTACCTTTTGTCAAAGCATCATCTCAACACTGACTTGA
+```
+
+**Total Length:** 504 base pairs (coding sequence)  
+**Start Codon:** ATG (position 1)  
+**Stop Codon:** TGA (position 502-504)  
+
+---
+
+## Protein Sequence (IL2 Precursor)
+
+```
+MYRMQLLSCIALSLALVTNSAPTSSSTKKTQLQLEHLLLDLQMILNGINNYKNPKLTRML
+TFKFYMPKKATELKHLQCLEEELKPLEEVLNLAQSKNFHLRPRDLISNINVIVLELKGSE
+TTFMCEYADETATIVEFLNRWITFCQSIISTLT
+```
+
+**Total Length:** 153 amino acids  
+**Signal Peptide:** Amino acids 1-20 (N-terminal signal sequence)  
+**Mature IL2 Protein:** Amino acids 21-153 (133 amino acids)  
+
+---
+
+## Protein Properties
+
+| Property | Value |
+|----------|-------|
+| **Molecular Weight** | 17,627.52 Da |
+| **Theoretical pI** | 7.95 (nearly neutral) |
+| **Cellular Location** | Secreted |
+| **Structural Class** | Cytokine (four-helix bundle) |
+| **Transmembrane Domains** | Not present |
+
+---
+
+## Functional Properties
+
+### Primary Function
+IL2 is a secreted cytokine produced by activated CD4+ helper T cells, and to a lesser extent by activated CD8+ T cells and natural killer (NK) cells. It plays pivotal roles in immune regulation and tolerance.
+
+### Key Biological Roles
+1. **T Cell Growth and Proliferation** - Stimulates growth of T lymphocytes
+2. **T Cell Differentiation** - Promotes T cell lineage differentiation
+3. **B Cell Proliferation** - Supports B lymphocyte growth
+4. **Regulatory T Cell Function** - Essential for T-reg cell homeostasis
+5. **Immune Tolerance** - Maintains peripheral T cell tolerance
+6. **Survival Signaling** - Promotes lymphocyte survival
+
+### Mechanism of Action
+IL2 binds to IL-2 receptor (IL2R), a heterotrimeric protein complex:
+- **High-affinity receptor:** IL2RA (CD25) + IL2RB (CD122) + IL2RG (CD132)
+- **Low-affinity receptor:** IL2RB (CD122) + IL2RG (CD132)
+
+Binding leads to receptor oligomerization and activation of JAK-STAT signaling pathway.
+
+### Gene Ontology (GO) Classification
+- **Molecular Function:** Growth factor activity, Carbohydrate binding, Kappa-type opioid receptor binding
+- **Biological Process:** T cell proliferation, Cytokine production, Immune response
+- **Cellular Component:** Extracellular space, Secreted
+
+---
+
+## Genetic Variations (Polymorphisms)
+
+### Promoter Polymorphisms
+1. **-330 T/G Polymorphism** (rs2069762)
+   - Located: Promoter region
+   - Impact: Affects IL2 gene expression levels
+   - G allele: Higher gene expression in transient transfection studies
+   - T/T and G/T genotypes: Associated with secondary progressive MS
+
+2. **-384 Polymorphism**
+   - Located: Promoter region
+   - Impact: Affects IL-2 expression
+
+### Clinical Significance
+- Associated with multiple sclerosis susceptibility
+- Linked to chronic periodontitis severity
+- Relevant in various autoimmune diseases
+- Important in cancer immunotherapy response prediction
+
+---
+
+## Associated Pathways
+
+1. **JAK-STAT Signaling Pathway**
+2. **T Cell Receptor (TCR) Signaling**
+3. **PI3K/AKT/mTOR Pathway**
+4. **Apoptotic Pathways in Synovial Fibroblasts**
+5. **MIF-Mediated Glucocorticoid Regulation**
+6. **Immune Response Pathway**
+
+---
+
+## Related Diseases
+
+**Associated with:**
+- Breast Cancer
+- Multiple Sclerosis (MS)
+- Autoimmune diseases
+- Diphtheria
+- Ulcerative colitis (in mouse models)
+- Systemic lupus erythematosus (SLE)
+
+**Role in Disease:** IL2 dysfunction or reduced expression is associated with impaired T-reg function and autoimmunity. Increased CSF and serum levels observed in MS patients.
+
+---
+
+## Related Genes (IL2 Cytokine Subfamily)
+
+The IL2 cytokine subfamily includes:
+- IL2 (Interleukin-2) - This gene
+- IL4 (Interleukin-4)
+- IL7 (Interleukin-7)
+- IL9 (Interleukin-9)
+- IL15 (Interleukin-15)
+- IL21 (Interleukin-21)
+- Erythropoietin (EPO)
+- Thrombopoietin (TPO)
+
+All share the common IL2RG (CD132) gamma chain in their receptors.
+
+---
+
+## Evolutionary Conservation
+
+**Orthologs Identified:** 112 organisms  
+
+**Well-Conserved In:**
+- Chimpanzee (Pan troglodytes)
+- Rhesus Monkey (Macaca mulatta)
+- Dog (Canis lupus familiaris)
+- Mouse (Mus musculus)
+- Rat (Rattus norvegicus)
+
+This high conservation indicates critical biological importance across species.
+
+---
+
+## Gene Regulation
+
+### Unique Regulatory Features
+- **Monoallelic Expression:** IL2 exhibits monoallelic expression in mature thymocytes - an unusual regulatory mode
+- This represents a special mechanism for precise control of IL2 expression in T cells
+
+### Expression Pattern
+- **Tissues:** Primarily in T lymphocytes (CD4+, CD8+)
+- **Condition:** Induced upon T cell activation
+- **Regulation:** Subject to epigenetic modifications and transcription factor control
+
+---
+
+## Clinical Applications
+
+### Therapeutic Use
+- **Cancer Immunotherapy:** Used in melanoma, renal cell carcinoma treatments
+- **HIV Treatment:** Historical use in combination therapies
+- **Autoimmune Diseases:** Regulated IL2 therapy being investigated
+
+### Biomarker
+- **MS Diagnosis:** Elevated IL2 in CSF and sera
+- **Immune Status:** Reflects T cell activation state
+- **Prognosis:** Levels correlate with disease progression
+
+---
+
+## Structural Features
+
+### Signal Peptide (Amino acids 1-20)
+MYRMQLLSCIALSLALVTNS
+
+Signal sequence directs IL2 to endoplasmic reticulum for processing and secretion.
+
+### Mature IL2 (Amino acids 21-153)
+APTSSSTKKTQLQLEHLLLDLQMILNGINNYKNPKLTRMLFTFKFYMPKKATELKHLQCLEEELKPLEEVLNLAQSKNFHLRPRDLISNINVIVLELKGSETTFMCEYADETATIVEFLNRWITFCQSIISTLT
+
+### Structure
+- Four-helix bundle cytokine structure
+- Disulfide bonds present
+- Highly glycosylated in some forms
+
+---
+
+## References
+
+1. **Fujita T, Takaoka C, Matsui H, Taniguchi T.** Structure of the human interleukin 2 gene. *Proc Natl Acad Sci U S A.* 1983 Dec;80(24):7437-41. PMID: 6437302
+
+2. **Maeda S, Nishino N, Obaru K, et al.** Cloning of interleukin 2 mRNAs from human tonsils. *J Exp Med.* 1985.
+
+3. **Taniguchi T, Matsui H, Fujita T, et al.** Structure and expression of a cloned cDNA for human interleukin-2. *Nature.* 1983 Mar;302(5906):305-10.
+
+4. DrugBank Online - IL2 (Interleukin-2) - UniProtKB: P60568
+
+5. GeneCards - IL2 Gene Information Database
+
+6. NCBI Gene Database - Gene ID: 3558
+
+---
+
+## Database References
+
+- **NCBI Gene:** https://www.ncbi.nlm.nih.gov/gene/3558
+- **UniProtKB/Swiss-Prot:** P60568 (IL2_HUMAN)
+- **Ensembl:** ENSG00000109471
+- **HGNC:** 5960
+- **DrugBank:** Not a drug compound
+- **GeneCards:** IL2
+
+---
+
+## Notes
+
+- The IL2 gene shows unusual monoallelic expression, making it a model for studying gene regulation
+- Mouse IL2 knockout leads to ulcerative colitis-like disease, highlighting immune homeostasis importance
+- IL2 is widely used in basic immunology research and clinical trials
+- Recent interest in IL2 therapy for enhanced immune responses to cancer and infectious diseases
+

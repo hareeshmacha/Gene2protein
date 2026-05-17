@@ -1,0 +1,106 @@
+{
+  "gene_information": {
+    "gene_name": "IL2",
+    "full_name": "Interleukin-2",
+    "synonyms": [
+      "IL-2",
+      "T-cell growth factor",
+      "TCGF"
+    ],
+    "organism": "Homo sapiens",
+    "ncbi_taxonomy_id": 9606,
+    "ncbi_gene_id": 3558,
+    "chromosomal_location": "4q27 (4q26-q27)",
+    "genomic_size_bp": 3662
+  },
+  "protein_information": {
+    "protein_name": "Interleukin-2",
+    "uniprot_id": "P60568",
+    "uniprot_entry": "IL2_HUMAN",
+    "length_aa": 153,
+    "molecular_weight_da": 17627.52,
+    "theoretical_pi": 7.95,
+    "cellular_location": "Secreted",
+    "signal_peptide": "1-20",
+    "mature_protein": "21-153"
+  },
+  "functional_annotation": {
+    "description": "Cytokine produced by activated CD4+ and CD8+ T lymphocytes. IL2 is a secreted cytokine important for the proliferation and differentiation of T and B lymphocytes.",
+    "go_functions": [
+      "Growth factor activity",
+      "Carbohydrate binding",
+      "Kappa-type opioid receptor binding"
+    ],
+    "receptor": {
+      "high_affinity": "Trimeric IL-2R: IL2RA/CD25, IL2RB/CD122, IL2RG/CD132",
+      "low_affinity": "Dimeric IL-2R: IL2RB/CD122, IL2RG/CD132"
+    },
+    "biological_roles": [
+      "T cell proliferation",
+      "T cell survival",
+      "T cell differentiation",
+      "B lymphocyte proliferation",
+      "Regulatory T cell (T-reg) homeostasis",
+      "Peripheral T cell tolerance maintenance"
+    ]
+  },
+  "pathways": [
+    "JAK-STAT signaling",
+    "T cell activation",
+    "Immune response",
+    "Apoptotic pathways in synovial fibroblasts",
+    "MIF mediated glucocorticoid regulation"
+  ],
+  "associated_diseases": [
+    "Breast Cancer",
+    "Multiple Sclerosis",
+    "Autoimmune diseases",
+    "Diphtheria"
+  ],
+  "genetic_variations": [
+    {
+      "polymorphism": "-330 T/G",
+      "rs_id": "rs2069762",
+      "location": "promoter region",
+      "significance": "Associated with gene expression levels"
+    },
+    {
+      "polymorphism": "-384 polymorphism",
+      "location": "promoter region",
+      "significance": "Affects IL-2 expression"
+    }
+  ],
+  "conservation": {
+    "orthologs_found_in": 112,
+    "well_conserved_organisms": [
+      "Chimpanzee",
+      "Rhesus monkey",
+      "Dog",
+      "Mouse",
+      "Rat"
+    ]
+  },
+  "gene_structure": {
+    "exons": "Multiple exons",
+    "regulatory_features": [
+      "Promoter region with polymorphisms at -330 and -384",
+      "Monoallelic expression in mature thymocytes"
+    ]
+  },
+  "references": [
+    {
+      "title": "Structure of the human interleukin 2 gene",
+      "authors": "Fujita T, Takaoka C, Matsui H, Taniguchi T",
+      "year": 1983,
+      "journal": "Proc Natl Acad Sci U S A",
+      "volume": 80,
+      "issue": 24,
+      "pages": "7437-41",
+      "pmid": 6437302
+    },
+    {
+      "title": "Cloning of interleukin 2 mRNAs from human tonsils",
+      "authors": "Maeda S, Nishino N, Obaru K, Mita S, Nomiyama H, Shimada K, Fujimoto K, Teranishi T, Hirano T, Onoue K"
+    }
+  ]
+}
